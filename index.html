@@ -1,75 +1,54 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050505" />
-  <meta name="description" content="Aveah Systems builds connected software for commercial roofing teams: AVEAHi, MYCOM, and TimeBridge." />
-  <title>Aveah Systems | Roofing Software</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      background: radial-gradient(circle at top, rgba(255, 122, 0, 0.18), transparent 35%), linear-gradient(135deg, #050505, #111111, #050505);
-      color: #fff;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      padding: 60px 20px;
-      text-align: center;
-    }
-    .container { max-width: 1200px; margin: 0 auto; }
-    .logo { width: 600px; max-width: 95%; margin-bottom: 20px; }
-    .motto { margin-bottom: 10px; color: rgba(255,255,255,.75); }
-    .eyebrow { color: #ff7a00; font-weight: 800; letter-spacing: .22em; font-size: .9rem; margin-bottom: 14px; }
-    .intro { max-width: 750px; margin: 0 auto 50px; color: rgba(255,255,255,.72); line-height: 1.7; font-size: 1.1rem; }
-    .products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 40px; text-align: left; }
-    .product-card { padding: 30px; border-radius: 20px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(12px); transition: transform .2s ease, border-color .2s ease; }
-    .product-card:hover { transform: translateY(-3px); border-color: rgba(255,122,0,.4); }
-    .product-logo { display: block; width: 120px; height: 90px; object-fit: contain; object-position: left center; margin-bottom: 12px; }
-    .product-card h2 { color: #ff7a00; margin: 0; font-size: 2rem; }
-    .product-subtitle { margin-top: 8px; font-weight: 700; color: rgba(255,255,255,.9); }
-    .product-description { margin: 16px 0 0; color: rgba(255,255,255,.72); line-height: 1.7; }
-    .footer { margin-top: 60px; color: rgba(255,255,255,.55); font-size: .9rem; line-height: 1.8; }
-    @media (max-width: 950px) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 650px) { .logo { width: 320px; } .products { grid-template-columns: 1fr; } .product-card { padding: 22px; } }
-    @media (prefers-reduced-motion: reduce) { .product-card { transition: none; } }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <img src="as-logo-white.png" alt="Aveah Systems" class="logo" />
-    <p class="motto">Bringing structure, clarity, and control to real-world operations.</p>
-    <div class="eyebrow">AVEAH SYSTEMS</div>
-    <p class="intro">Aveah Systems develops connected software for commercial roofing teams — from inspection and estimating through field operations, time tracking, and closeout.</p>
-
-    <section class="products" aria-label="Aveah Systems products">
-      <article class="product-card">
-        <img src="aveahi_logo.png" alt="AVEAHi logo" class="product-logo" />
-        <h2>AVEAHi</h2>
-        <div class="product-subtitle">Inspection + Estimating Intelligence</div>
-        <p class="product-description">AVEAHi helps roofing companies inspect properties, trace roof sections, build estimates, evaluate assemblies and warranties, account for weather, and prepare professional proposals.</p>
-      </article>
-
-      <article class="product-card">
-        <img src="mycomlogoorange.png" alt="MYCOM logo" class="product-logo" />
-        <h2>MYCOM</h2>
-        <div class="product-subtitle">Operations + Production Management</div>
-        <p class="product-description">MYCOM connects approved work to the field with tickets, crew assignments, documentation, production visibility, job progress, and closeouts.</p>
-      </article>
-
-      <article class="product-card">
-        <img src="time-bridge.jpg" alt="TimeBridge logo" class="product-logo" />
-        <h2>TimeBridge</h2>
-        <div class="product-subtitle">Crew Time + Approval Workflow</div>
-        <p class="product-description">TimeBridge gives crews a straightforward way to record work hours and gives leads and office teams a clear path to review, approve, audit, and export time records for payroll.</p>
-      </article>
-    </section>
-
-    <footer class="footer">
-      <strong>AVEAHi</strong> → Inspection, Estimating &amp; Proposals<br />
-      <strong>MYCOM</strong> → Operations, Production &amp; Closeout<br />
-      <strong>TimeBridge</strong> → Time Tracking, Approvals &amp; Payroll Exports
-    </footer>
-  </main>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d11"><meta name="description" content="AVEAHi by Aveah Systems: roofing estimating and customer-ready proposals, built for real field workflows. Request private beta access.">
+<meta property="og:title" content="AVEAHi by Aveah Systems | Roofing Estimates & Proposals"><meta property="og:description" content="From roof measurements to customer-ready proposals. Explore AVEAHi and request beta access.">
+<title>AVEAHi by Aveah Systems | Roofing Estimating & Proposals</title>
+<style>
+:root{--bg:#0b0d11;--panel:#171b21;--gold:#d8aa60;--gold2:#f1cc88;--white:#f8f7f3;--muted:#b4b8bf;--border:#373330}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.container{max-width:1160px;margin:auto;padding:0 24px}
+header{background:rgba(11,13,17,.97);border-bottom:1px solid #34302c}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.wordmark{font-weight:850;letter-spacing:.08em;text-decoration:none;white-space:nowrap}.wordmark span{color:var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:22px}nav a{color:#d7d6d2;font-size:.9rem;text-decoration:none}nav a:hover{color:var(--gold)}
+.hero{background:radial-gradient(ellipse at 82% 33%,#62451e4f,transparent 53%),linear-gradient(145deg,#15191f,#0b0d11);border-bottom:1px solid #312b25}
+.hero-grid{min-height:600px;display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center;padding-top:65px;padding-bottom:65px}.eyebrow{color:var(--gold);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+h1,h2,h3{line-height:1.14;letter-spacing:-.04em}h1{font-size:clamp(3.2rem,6.5vw,6rem);margin:19px 0 22px}h1 em,h2 em{color:var(--gold);font-style:normal}
+.lead{font-size:1.16rem;color:#cac9c5;max-width:620px}.button-row{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.btn{display:inline-block;padding:14px 22px;text-decoration:none;font-weight:800;font-size:.92rem;border-radius:7px}.btn-primary{color:#17120d;background:var(--gold)}.btn-primary:hover{background:var(--gold2)}.btn-secondary{border:1px solid #756448}.btn-secondary:hover{border-color:var(--gold)}
+.hero-visual{position:relative;min-height:360px;display:grid;place-items:center;border:1px solid #6b502f;border-radius:20px;background:radial-gradient(circle,#b989342b,transparent 64%);overflow:hidden}
+.hero-visual:before{content:"";position:absolute;width:78%;aspect-ratio:1;border:1px solid #bb8a492b;border-radius:50%}.crest{position:relative;z-index:1;width:78%;max-height:320px;object-fit:contain;filter:drop-shadow(0 15px 24px #0008)}
+.hero-visual .hero-caption{position:absolute;bottom:18px;letter-spacing:.18em;font-size:.65rem;color:var(--gold)}
+section{padding:82px 0}.section-intro{max-width:780px;margin-bottom:34px}h2{font-size:clamp(2.1rem,4.2vw,3.6rem);margin:13px 0 20px}.muted{color:var(--muted)}
+.feature{background:#f2efe8;color:#191b1e}.feature .muted{color:#555c64}.feature .eyebrow{color:#9d702f}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.workflow{background:#1b2028;color:#f6f6f2;border-radius:16px;padding:28px;box-shadow:0 18px 50px #0002}.workflow-head{font-size:.75rem;letter-spacing:.14em;color:var(--gold);font-weight:800;margin-bottom:18px}.step{display:flex;gap:17px;border-top:1px solid #41464c;padding:16px 0}.step b{color:var(--gold)}.step strong{display:block}.step p{font-size:.89rem;color:#b4bac0;margin:3px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid #41403d;border-radius:14px;padding:27px;min-height:280px}.card.highlight{border-color:#c59a57}.card-logo{width:185px;height:72px;max-width:100%;object-fit:contain;object-position:left center}.card h3{font-size:1.6rem;margin:18px 0 10px}.card p{color:var(--muted);font-size:.94rem}.tag{display:inline-block;color:var(--gold);font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:850}
+.about{border-top:1px solid #35312d;background:#13161b}.two{display:grid;grid-template-columns:1fr 1fr;gap:55px}.contact{border-top:1px solid #40362b;background:radial-gradient(circle at right,#6e4d2435,transparent 50%)}.contact-box{border:1px solid #a98247;border-radius:17px;padding:30px;background:#1a1a1b}
+footer{padding:30px 0;border-top:1px solid #302e2b;color:#a5a5a6;font-size:.86rem}.footer-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+@media(max-width:800px){.hero-grid,.feature-grid,.two{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.hero-grid{gap:26px;padding-top:50px}.hero-visual{min-height:270px}.crest{max-height:240px}}
+@media(max-width:520px){nav{gap:12px}.nav{display:block;padding-top:17px;padding-bottom:17px}nav{margin-top:12px}h1{font-size:3rem}section{padding:55px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="container nav"><a class="wordmark" href="#home">AVEAH <span>SYSTEMS</span></a><nav aria-label="Site navigation"><a href="#aveahi">AVEAHi</a><a href="#products">Our software</a><a href="#about">About</a><a href="#contact">Beta access</a></nav></div></header>
+<main>
+<div class="hero" id="home"><div class="container hero-grid"><div>
+<div class="eyebrow">Introducing our flagship software · Private beta preparation</div>
+<h1>Meet <em>AVEAHi.</em></h1><p class="lead">Roofing estimates and proposals built for the real world. Work with the measurements you have, trace a roof when you need to, and turn detailed scopes into professional customer-ready quotes.</p>
+<div class="button-row"><a class="btn btn-primary" href="#contact">Request beta access</a><a class="btn btn-secondary" href="#aveahi">See how AVEAHi works</a></div>
+<p class="muted" style="font-size:.82rem;margin-top:21px">An Aveah Systems product · Designed around field workflows · In development</p>
+</div><div class="hero-visual"><img class="crest" src="assets/aveah-crest.png" onerror="this.onerror=null;this.src='as-logo-white.png'" alt="Aveah Systems corporate emblem"><span class="hero-caption">AVEAH SYSTEMS · EST. 2026</span></div></div></div>
+<section id="aveahi" class="feature"><div class="container feature-grid"><div><div class="eyebrow">AVEAHi · Estimating intelligence</div><h2>From the roof to the <em>proposal.</em></h2><p class="muted">Built for commercial and residential roofing workflows. AVEAHi is designed to support estimates without requiring a map: start with manual measurements or use optional roof tracing when it helps.</p><p class="muted">Build a scope, account for costs, and prepare the details your customer needs to make a decision.</p><a class="btn btn-primary" href="#contact">Ask about testing AVEAHi</a></div>
+<div class="workflow" aria-label="AVEAHi workflow preview"><div class="workflow-head">THE AVEAHi WORKFLOW · PRODUCT PREVIEW</div>
+<div class="step"><b>01</b><div><strong>Start with the property</strong><p>Enter the job and roof sections.</p></div></div>
+<div class="step"><b>02</b><div><strong>Choose your measurements</strong><p>Manual dimensions or optional map trace.</p></div></div>
+<div class="step"><b>03</b><div><strong>Build an estimate</strong><p>Materials, labor, assembly, and pricing inputs.</p></div></div>
+<div class="step"><b>04</b><div><strong>Prepare a professional quote</strong><p>Present a clear, customer-facing proposal.</p></div></div>
+</div></div></section>
+<section id="products"><div class="container"><div class="section-intro"><div class="eyebrow">The Aveah Systems family</div><h2>One company. <em>Connected solutions.</em></h2><p class="muted">AVEAHi comes first. Our wider roadmap connects estimating, business operations, and workforce management across the same working day.</p></div>
+<div class="cards">
+<article class="card highlight"><span class="tag">Flagship · Preparing for beta</span><img class="card-logo" src="assets/aveahi-wordmark.svg" alt="AVEAHi"><p>Roofing estimates, measurements, pricing workflows, and customer-ready proposals.</p><a href="#aveahi" style="color:var(--gold)">Explore AVEAHi</a></article>
+<article class="card"><span class="tag">In development</span><img class="card-logo" src="assets/mycom-wordmark.svg" alt="MYCOM"><p>Operations, work tickets, production visibility, and field-to-office coordination.</p></article>
+<article class="card"><span class="tag">Future platform · Name pending</span><h3>Workforce tools</h3><p>Timekeeping, scheduling, approvals, and payroll-ready records. Public branding is being finalized.</p></article>
+</div></div></section>
+<section id="about" class="about"><div class="container two"><div><div class="eyebrow">Our story</div><h2>Built with purpose. <em>Named for the future.</em></h2></div><div><p class="muted">Aveah Systems began with a simple goal: build software that respects the way people actually work. Our earliest ideas came from the challenges contractors face in the field and in the office.</p><p class="muted">Founded in Wisconsin and named after the founder's daughter, the company is building practical products with a long-term vision.</p></div></div></section>
+<section id="contact" class="contact"><div class="container two"><div><div class="eyebrow">AVEAHi private beta interest</div><h2>Help shape <em>what comes next.</em></h2><p class="muted">Roofing contractors: interested in trying AVEAHi or sharing how your team estimates work? Tell us what you'd like to test.</p><p class="muted" style="font-size:.85rem">Private beta access is limited and not guaranteed. No public app release date has been announced.</p></div><div class="contact-box"><h3>Start a conversation.</h3><p class="muted">Send your company name, roofing specialty, and what you want to explore.</p><a class="btn btn-primary" href="mailto:owner@aveahsystems.com?subject=AVEAHi%20Beta%20Interest&amp;body=Company%3A%0AContact%3A%0ARoofing%20specialty%3A%0AWhat%20we%27d%20like%20to%20test%3A%0A">Email about beta access</a><p style="margin-top:18px"><a style="color:var(--gold)" href="mailto:owner@aveahsystems.com">owner@aveahsystems.com</a></p></div></div></section>
+</main><footer><div class="container footer-row"><span>© 2026 Aveah Systems · All rights reserved.</span><span>Products in development. Features subject to change.</span></div></footer>
+</body></html>
